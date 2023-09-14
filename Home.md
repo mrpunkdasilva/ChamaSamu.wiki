@@ -2,6 +2,16 @@
 
 Esta wiki é uma fonte de informações para ajudar você a começar a usar a biblioteca **ChamaSamu** em seus projetos de desenvolvimento PHP. Aqui, você encontrará informações sobre como instalar a biblioteca, uma descrição geral de seus recursos e exemplos de uso.
 
+## Objetivo
+O objetivo principal do ChamaSamu é fornecer uma maneira simples e eficaz de depurar seu código PHP. Seja você um desenvolvedor iniciante ou experiente, essa biblioteca pode ser uma adição valiosa ao seu conjunto de ferramentas.
+
+## Recursos Destacados
+- Exibição de Saída de Depuração: O ChamaSamu oferece métodos para exibir saídas de depuração de forma organizada, seja em formato de texto simples, JSON ou até mesmo saídas personalizadas.
+
+- Exibição de Dados de Requisição: É possível depurar dados de sessão, arrays GET e POST com facilidade, permitindo que você verifique o estado das variáveis e parâmetros de requisição.
+
+- Exibição de Código: Se você precisa depurar blocos de código, a biblioteca pode exibir código-fonte formatado para uma análise mais detalhada.
+
 ## Conteúdo da Wiki
 
 1. [Introdução](#introdução)
